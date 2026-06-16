@@ -1,1 +1,3 @@
-stashing
+commit B
+commit B
+commit c
